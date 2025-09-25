@@ -1,0 +1,11 @@
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.csproj.AssemblyReference.cache
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.MainForm.resources
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.PartnerForm.resources
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.csproj.GenerateResource.cache
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\PartnerManagementSystem.csproj.CoreCompileInputs.cache
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+H:\экз\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
